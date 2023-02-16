@@ -41,7 +41,7 @@ Crie o data.zip e ele deve conter um arquivo lua init.lua, e então adicione a p
 
 ANDROID_NDK_HOME Precisa apontar para o a Pasta NDK (Ex.: C:\Users\Administrator\AppData\Local\Android\Sdk\ndk\25.1.8937393).
 
-Exemplo Comando `ANDROID_NDK_HOME  C:\Users\Administrator\AppData\Local\Android\Sdk\ndk\25.1.8937393`
+PATH  `ANDROID_NDK_HOME  C:\Users\Administrator\AppData\Local\Android\Sdk\ndk\25.1.8937393`
 
 VCPKG_ROOT precisa apontar para a pasta do VCPKG
 
