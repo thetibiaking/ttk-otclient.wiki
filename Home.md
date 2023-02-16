@@ -1,7 +1,7 @@
 ### Bem vindo a wiki do OTC-TK
 aqui você ira ficar por dentro dos meios de compilação.
 
-[Android]()
+[Android](https://github.com/TheTibiaking/otclient-tibiaking/wiki/Compila%C3%A7%C3%A3o-Android-(Windows))
 
 [Arch Linux]()
 
