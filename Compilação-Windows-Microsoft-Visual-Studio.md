@@ -22,10 +22,8 @@ Lembre-se de seguir os passos corretamente, Visite em caso de duvidas [Official 
 
 `git clone --recursive https://github.com/mehah/otclient.git`
 
-**4. Instalando as libs**
-As libs serão instalada automaticamente no proximo passo.
 
-**5. Build**
+**4. Build**
 Open vc17/otclient.vcxproj.
 
 Escolhe a configuração de compilação(Release e x64).
